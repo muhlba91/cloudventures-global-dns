@@ -1,0 +1,9 @@
+[global]
+# paragraphs are one line (MD013), relative links like ../../issues point at GitHub (MD057)
+disable = ["MD013", "MD057"]
+exclude = [
+  ".idea",
+  ".mise",
+  ".venv",
+  "LICENSE.md",
+]
