@@ -13,6 +13,17 @@
         preference: 10
   - type: TXT
     value: v=spf1 mx include:eu-sender.zohobooks.com include:outbound.mailhop.org -all
+  - type: CAA
+    values:
+      - flags: 0
+        tag: issue
+        value: letsencrypt.org
+      - flags: 0
+        tag: issue
+        value: sectigo.com
+      - flags: 0
+        tag: iodef
+        value: mailto:postmaster@muehlbachler.io
 _adsp._domainkey:
   type: TXT
   value: dkim=all
