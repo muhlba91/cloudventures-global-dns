@@ -9,7 +9,7 @@
       - ns-cloud-c4.googledomains.com.
   - type: MX
     values:
-      - exchange: mail.kmp.eu.com.
+      - exchange: mail.muehlbachler.io.
         preference: 10
   - type: TXT
     value: v=spf1 mx include:outbound.mailhop.org -all
