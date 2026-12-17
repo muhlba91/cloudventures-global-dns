@@ -24,9 +24,6 @@
       - flags: 0
         tag: iodef
         value: mailto:postmaster@muehlbachler.io
-_adsp._domainkey:
-  type: TXT
-  value: dkim=all
 _dmarc:
   type: TXT
   value: v=DMARC1\; p=reject\; sp=reject\; rua=mailto:re+t4nhqhmwdu5@dmarc.postmarkapp.com\; ruf=mailto:postmaster@cloudventures.cloud\; fo=0\; adkim=r\; aspf=r\; rf=afrf\; ri=86400
@@ -60,4 +57,25 @@ _autodiscover._tcp:
     priority: 0
     weight: 0
     port: 443
+    target: mail.muehlbachler.io.
+_imaps._tcp:
+  type: SRV
+  value:
+    priority: 0
+    weight: 1
+    port: 993
+    target: mail.muehlbachler.io.
+_submissions._tcp:
+  type: SRV
+  value:
+    priority: 0
+    weight: 1
+    port: 465
+    target: mail.muehlbachler.io.
+_sieve._tcp:
+  type: SRV
+  value:
+    priority: 0
+    weight: 1
+    port: 4190
     target: mail.muehlbachler.io.
