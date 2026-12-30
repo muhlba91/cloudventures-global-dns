@@ -1,1 +1,1 @@
-FROM octodns/googlecloud:2026.12@sha256:c5c746032a6c364b1f5f3fa96185c5059e367ce3826d0459635487f5a3a6be5b
+FROM octodns/googlecloud:2026.12@sha256:da7ccad011614e4c89c67e80fae27cfc15c582d2b789d44aa262ed49ae0ce13a
